@@ -1,13 +1,9 @@
+streamlit
 torch
 torchvision
 transformers
-datasets
-accelerate
 opencv-python-headless
 Pillow
-matplotlib
 numpy
-streamlit
-pytesseract
 easyocr
 sentencepiece
