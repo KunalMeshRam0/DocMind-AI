@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Dataset
+dataset/
+*.zip
+
+# Model checkpoints
+*.bin
+
+# Streamlit cache
+.streamlit/
+
+# Output files
+outputs/
